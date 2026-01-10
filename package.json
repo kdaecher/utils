@@ -1,0 +1,30 @@
+{
+  "name": "@karsondaecher/utils",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./console_image": {
+      "types": "./dist/console_image/index.d.ts",
+      "import": "./dist/console_image/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "author": "Karson Daecher",
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
