@@ -5,7 +5,7 @@ utils collected over the years
 ## Installation
 
 ```bash
-npm install git+https://github.com/karsondaecher/utils.git
+npm install git+https://github.com/kdaecher/utils.git
 ```
 
 or
@@ -13,7 +13,7 @@ or
 ```json
 {
   "dependencies": {
-    "@karsondaecher/utils": "git+https://github.com/karsondaecher/utils.git"
+    "@kdaecher/utils": "git+https://github.com/kdaecher/utils.git"
   }
 }
 ```
